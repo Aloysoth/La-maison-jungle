@@ -1,0 +1,12 @@
+/* Conteneur pour les toasts */
+.toasts-container {
+	position: fixed;
+	bottom: 0;
+	right: 0;
+	pointer-events: none;  /* Ne bloque pas les clics */
+	z-index: 999;
+}
+
+.toasts-container > * {
+	pointer-events: auto;  /* Mais les toasts eux-mêmes sont cliquables */
+}

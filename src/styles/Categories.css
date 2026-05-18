@@ -1,0 +1,40 @@
+.lmj-categories {
+	text-align: center;
+	padding: 30px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.lmj-categories-select {
+	margin-right: 15px;
+	padding: 8px 12px;
+	border: 2px solid #31b572;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 14px;
+	background-color: white;
+	transition: all 0.2s ease;
+}
+
+.lmj-categories-select:hover {
+	background-color: #31b572;
+	color: white;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+	.lmj-categories {
+		padding: 20px 16px;
+		flex-direction: row;
+		gap: 8px;
+	}
+
+	.lmj-categories-select {
+		margin-right: 8px;
+		padding: 8px 10px;
+		font-size: 13px;
+	}
+}

@@ -1,0 +1,60 @@
+.lmj-plant-item-cover {
+	height: 250px;
+	width: 250px;
+	border-radius: 20px;
+	object-fit: cover;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lmj-plant-item-cover:hover {
+	transform: scale(1.02);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.lmj-plant-item {
+	margin: 10px;
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	flex-direction: column;
+	text-transform: capitalize;
+	position: relative;
+}
+
+.lmj-plant-item-wrapper {
+	position: relative;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin-bottom: 12px;
+}
+
+.lmj-plant-item-name {
+	font-size: 18px;
+	font-weight: 600;
+	margin: 8px 0;
+	color: #333;
+	letter-spacing: 0.3px;
+}
+
+.lmj-plant-item-care {
+	display: flex;
+	gap: 12px;
+	justify-content: center;
+	width: 100%;
+	margin-top: 8px;
+}
+
+.lmj-plant-item-price {
+	position: absolute;
+	border-radius: 20px 20px 20px 0;
+	background-color: #31b472;
+	color: white;
+	padding: 15px;
+	right: 0;
+	top: 0;
+	font-weight: 600;
+	font-size: 18px;
+	box-shadow: 0 2px 8px rgba(49, 180, 114, 0.3);
+}

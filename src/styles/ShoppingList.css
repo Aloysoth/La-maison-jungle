@@ -1,0 +1,64 @@
+.lmj-plant-list {
+    list-style-type: none;
+    padding: 32px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.lmj-plant-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.lmj-add-button {
+    background-color: #31b572;
+    border: none;
+    color: white;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.lmj-add-button:hover {
+    background-color: #28a062;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(49, 180, 114, 0.3);
+}
+
+.lmj-add-button:active {
+    transform: translateY(0);
+}
+
+/* TABLETTE : 2 colonnes max */
+@media (max-width: 1024px) {
+    .lmj-plant-list {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        padding: 24px;
+    }
+}
+
+/* MOBILE : 1 colonne, centré */
+@media (max-width: 768px) {
+    .lmj-plant-list {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 16px;
+        max-width: 100%;
+    }
+
+    .lmj-add-button {
+        padding: 14px 16px;
+        font-size: 15px;
+    }
+}

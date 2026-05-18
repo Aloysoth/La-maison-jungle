@@ -1,0 +1,14 @@
+/* DESKTOP : 2 colonnes côte à côte */
+.lmj-layout-inner {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+/* TABLETTE & MOBILE : 1 colonne, panier en haut */
+@media (max-width: 768px) {
+    .lmj-layout-inner {
+        flex-direction: column;
+        gap: 0;
+    }
+}
